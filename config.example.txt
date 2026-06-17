@@ -1,0 +1,6 @@
+localhost
+8000
+admin
+admin
+metrics
+metrics
